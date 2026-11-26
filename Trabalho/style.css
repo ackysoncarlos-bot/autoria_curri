@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #e8eef5;
+    padding: 30px 15px;
+    color: #263b50;
+}
+
+/* CURRÍCULO */
+
+.curriculo {
+    display: flex;
+    max-width: 1050px;
+    width: 100%;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 25px rgba(20, 50, 80, 0.12);
+}
+
+/* LATERAL */
+
+.lateral {
+    width: 35%;
+    min-height: 800px;
+    padding: 35px 25px;
+
+    background: linear-gradient(
+        160deg,
+        #102f50,
+        #174d78,
+        #236b96
+    );
+
+    color: #ffffff;
+    text-align: center;
+}
+
+/* FOTO */
+
+.foto img {
+    width: 130px;
+    height: 130px;
+    display: block;
+    margin: 0 auto 20px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #d8efff;
+}
+
+/* NOME */
+
+.lateral h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* TÍTULOS LATERAIS */
+
+.lateral h2 {
+    font-size: 18px;
+    margin: 30px 0 15px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    padding-bottom: 10px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes,
+.contato {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo {
+    width: 65%;
+    padding: 40px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #f2f7fc
+    );
+
+    color: #34495e;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* SEÇÕES */
+
+.conteudo section {
+    margin-bottom: 35px;
+}
+
+/* TÍTULOS PRINCIPAIS */
+
+.conteudo section h2 {
+    color: #174d78;
+    font-size: 21px;
+
+    border-bottom: 2px solid #9bc9e5;
+
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* PARÁGRAFOS */
+
+.conteudo p {
+    margin-bottom: 12px;
+}
+
+/* LISTAS */
+
+.conteudo ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+.conteudo li {
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .curriculo {
+        flex-direction: column;
+    }
+
+    .lateral,
+    .conteudo {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .lateral {
+        padding: 30px 20px;
+    }
+
+    .conteudo {
+        padding: 30px 20px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    .lateral h1 {
+        font-size: 22px;
+    }
+
+    .lateral h2,
+    .conteudo section h2 {
+        font-size: 18px;
+    }
+
+    .conteudo {
+        font-size: 15px;
+    }
+
+}
